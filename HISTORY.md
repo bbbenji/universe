@@ -1,5 +1,6 @@
 # List of all my starred GitHub repositories
 
+* [snazzybean/roommind](https://github.com/snazzybean/roommind)
 * [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
 * [tommasobbianchi/mesh2step](https://github.com/tommasobbianchi/mesh2step)
 * [BlinkingSun/stl2step](https://github.com/BlinkingSun/stl2step)
@@ -74,7 +75,6 @@
 * [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest)
 * [DenisSergeevitch/chatgpt-custom-instructions](https://github.com/DenisSergeevitch/chatgpt-custom-instructions)
 * [lovelylain/hass_ingress](https://github.com/lovelylain/hass_ingress)
-* [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy)
 * [jdx/mise](https://github.com/jdx/mise)
 * [4gray/iptvnator](https://github.com/4gray/iptvnator)
 * [syssi/esphome-xiaomi-philips-light](https://github.com/syssi/esphome-xiaomi-philips-light)
