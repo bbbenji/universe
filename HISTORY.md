@@ -1,5 +1,6 @@
 # List of all my starred GitHub repositories
 
+* [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
 * [porech/roborock-oucher](https://github.com/porech/roborock-oucher)
 * [chrisdoelcreates/vape-power-bank](https://github.com/chrisdoelcreates/vape-power-bank)
 * [topgrade-rs/topgrade](https://github.com/topgrade-rs/topgrade)
