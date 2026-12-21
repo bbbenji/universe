@@ -1,5 +1,8 @@
 # List of all my starred GitHub repositories
 
+* [nxn94/AutoMorpheBuilder](https://github.com/nxn94/AutoMorpheBuilder)
+* [kdmukAI-bot/3d-print-monitor](https://github.com/kdmukAI-bot/3d-print-monitor)
+* [saadkamal/opensky](https://github.com/saadkamal/opensky)
 * [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
 * [porech/roborock-oucher](https://github.com/porech/roborock-oucher)
 * [chrisdoelcreates/vape-power-bank](https://github.com/chrisdoelcreates/vape-power-bank)
@@ -37,7 +40,7 @@
 * [ByteAtATime/flare](https://github.com/ByteAtATime/flare)
 * [mieubrisse/cmdk](https://github.com/mieubrisse/cmdk)
 * [Abdess/retrobios](https://github.com/Abdess/retrobios)
-* [antfu-collective/icones](https://github.com/antfu-collective/icones)
+* [made-in-common/icones](https://github.com/made-in-common/icones)
 * [JustinBeckwith/linkinator](https://github.com/JustinBeckwith/linkinator)
 * [panguin6010/awesome-limitless](https://github.com/panguin6010/awesome-limitless)
 * [louislam/dockge](https://github.com/louislam/dockge)
